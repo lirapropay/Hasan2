@@ -1,0 +1,89 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "gitsafe-backup"]
+	url = git://gitsafe:5418/backup.git
+	fetch = +refs/heads/*:refs/remotes/gitsafe-backup/*
+	skipFetchAll = true
+	lfsurl = http://gitsafe:5419
+[lfs "http://gitsafe:5419"]
+	locksverify = false
+[remote "subrepl-h1fg9w51"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-h1fg9w51/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[lfs]
+	repositoryformatversion = 0
+[remote "subrepl-3fz44zmq"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-3fz44zmq/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-skusmw0n"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-skusmw0n/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-p4j8l0ci"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-p4j8l0ci/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-bu7fccuu"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-bu7fccuu/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-sx6eirdd"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-sx6eirdd/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-yi18pjla"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-yi18pjla/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-2st05dnw"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-2st05dnw/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-0re4l3aa"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-0re4l3aa/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-1c2xb2px"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-1c2xb2px/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-dw507v3q"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-dw507v3q/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-luk421nx"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-luk421nx/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-ear0yek3"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-ear0yek3/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-j0h9h8wu"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-j0h9h8wu/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-9jvk98ry"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-9jvk98ry/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-0awpookg"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-0awpookg/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-784b2j47"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-784b2j47/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "subrepl-oh22955s"]
+	url = git+ssh://git@ssh.archer.replit.dev:/home/runner/workspace
+	fetch = +refs/heads/*:refs/remotes/subrepl-oh22955s/*
+	lfsurl = ssh://git@ssh.archer.replit.dev/home/runner/workspace
+[remote "github"]
+	url = https://github.com/lirapropay/Hasan2.git
+	fetch = +refs/heads/*:refs/remotes/github/*

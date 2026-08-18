@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1784135537842,
+      "tag": "0000_broken_wendell_vaughn",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1753741200000,
+      "tag": "0001_rename_clerk_id_to_supabase_id",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1785284971948,
+      "tag": "0002_drop_unused_profile_columns",
+      "breakpoints": true
+    }
+  ]
+}

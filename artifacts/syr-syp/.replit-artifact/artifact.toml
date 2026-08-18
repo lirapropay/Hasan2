@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "LiraPro - سعر الليرة"
+version = "1.0.0"
+id = "artifacts/syr-syp"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19371
+
+[services.development]
+run = "pnpm --filter @workspace/syr-syp run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/syr-syp", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/syr-syp/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19371"
+BASE_PATH = "/"

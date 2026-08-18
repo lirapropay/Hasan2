@@ -1,0 +1,297 @@
+{
+  "b8bc8e6c-d1c3-4c8d-80db-8bddfef97a84": [],
+  "a226b23d-e16f-4bfe-bd55-62a84ac02e16": [
+    {
+      "id": 1781284696623,
+      "title": "تم حذف حسابك",
+      "body": "تم حذف حساب Saraf نهائياً من المنصة.",
+      "type": "warning",
+      "icon": "admin",
+      "sender": "LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "a226b23d-e16f-4bfe-bd55-62a84ac02e16",
+      "createdAt": "2026-06-12T17:18:16.623Z"
+    },
+    {
+      "id": 1781284650741,
+      "title": "تم قبول طلبك ✅",
+      "body": "مرحباً! تم قبول طلب انضمامك كتاجر في منصة LiraPro.",
+      "type": "success",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "a226b23d-e16f-4bfe-bd55-62a84ac02e16",
+      "createdAt": "2026-06-12T17:17:30.741Z"
+    },
+    {
+      "id": 1781282978209,
+      "title": "تم حذف حسابك",
+      "body": "تم حذف حساب ذهب نهائياً من المنصة.",
+      "type": "warning",
+      "icon": "admin",
+      "sender": "LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "a226b23d-e16f-4bfe-bd55-62a84ac02e16",
+      "createdAt": "2026-06-12T16:49:38.209Z"
+    },
+    {
+      "id": 1781282829384,
+      "title": "تم توثيق حسابك ✓",
+      "body": "تهانينا! تم قبول طلب توثيق حسابك. ستظهر علامة التوثيق بجانب اسمك الآن.",
+      "type": "success",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "a226b23d-e16f-4bfe-bd55-62a84ac02e16",
+      "createdAt": "2026-06-12T16:47:09.384Z"
+    },
+    {
+      "id": 1781282810969,
+      "title": "تم قبول طلبك ✅",
+      "body": "مرحباً! تم قبول طلب انضمامك كتاجر في منصة LiraPro.",
+      "type": "success",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "a226b23d-e16f-4bfe-bd55-62a84ac02e16",
+      "createdAt": "2026-06-12T16:46:50.969Z"
+    },
+    {
+      "id": 1781282802159,
+      "title": "بشأن طلب التوثيق",
+      "body": "تم مراجعة طلب التوثيق الخاص بك ورفضه في هذه المرحلة. يمكنك إعادة التقديم لاحقاً.",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "a226b23d-e16f-4bfe-bd55-62a84ac02e16",
+      "createdAt": "2026-06-12T16:46:42.159Z"
+    },
+    {
+      "id": 1781282800492,
+      "title": "تم توثيق حسابك ✓",
+      "body": "تهانينا! تم قبول طلب توثيق حسابك. ستظهر علامة التوثيق بجانب اسمك الآن.",
+      "type": "success",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "a226b23d-e16f-4bfe-bd55-62a84ac02e16",
+      "createdAt": "2026-06-12T16:46:40.492Z"
+    },
+    {
+      "id": 1781282798317,
+      "title": "بشأن طلب التوثيق",
+      "body": "تم مراجعة طلب التوثيق الخاص بك ورفضه في هذه المرحلة. يمكنك إعادة التقديم لاحقاً.",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "a226b23d-e16f-4bfe-bd55-62a84ac02e16",
+      "createdAt": "2026-06-12T16:46:38.317Z"
+    }
+  ],
+  "4b40dab5-379e-4c62-8720-77dd95798ee6": [
+    {
+      "id": 1781355307176,
+      "title": "بشأن طلب التوثيق",
+      "body": "تم مراجعة طلب التوثيق الخاص بك ورفضه في هذه المرحلة. يمكنك إعادة التقديم لاحقاً.",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-13T12:55:07.176Z"
+    },
+    {
+      "id": 1781355306592,
+      "title": "تم توثيق حسابك ✓",
+      "body": "تهانينا! تم قبول طلب توثيق حسابك. ستظهر علامة التوثيق بجانب اسمك الآن.",
+      "type": "success",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-13T12:55:06.592Z"
+    },
+    {
+      "id": 1781355306232,
+      "title": "بشأن طلب التوثيق",
+      "body": "تم مراجعة طلب التوثيق الخاص بك ورفضه في هذه المرحلة. يمكنك إعادة التقديم لاحقاً.",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-13T12:55:06.232Z"
+    },
+    {
+      "id": 1781354547020,
+      "title": "بشأن طلب التوثيق",
+      "body": "تم مراجعة طلب التوثيق الخاص بك ورفضه في هذه المرحلة. يمكنك إعادة التقديم لاحقاً.",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-13T12:42:27.020Z"
+    },
+    {
+      "id": 1781354485502,
+      "title": "بشأن طلب التوثيق",
+      "body": "تم مراجعة طلب التوثيق الخاص بك ورفضه في هذه المرحلة. يمكنك إعادة التقديم لاحقاً.",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-13T12:41:25.502Z"
+    },
+    {
+      "id": 1781293987870,
+      "title": "تم توثيق حسابك ✓",
+      "body": "تهانينا! تم قبول طلب توثيق حسابك. ستظهر علامة التوثيق بجانب اسمك الآن.",
+      "type": "success",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-12T19:53:07.870Z"
+    },
+    {
+      "id": 1781292256560,
+      "title": "بشأن طلب التوثيق",
+      "body": "تم مراجعة طلب التوثيق الخاص بك ورفضه في هذه المرحلة. يمكنك إعادة التقديم لاحقاً.",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-12T19:24:16.560Z"
+    },
+    {
+      "id": 1781292222356,
+      "title": "تم حذف حسابك",
+      "body": "تم حذف حساب محمد نهائياً من المنصة.",
+      "type": "warning",
+      "icon": "admin",
+      "sender": "LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-12T19:23:42.356Z"
+    },
+    {
+      "id": 1781292215036,
+      "title": "تم توثيق حسابك ✓",
+      "body": "تهانينا! تم قبول طلب توثيق حسابك. ستظهر علامة التوثيق بجانب اسمك الآن.",
+      "type": "success",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-12T19:23:35.036Z"
+    },
+    {
+      "id": 1781292106136,
+      "title": "بشأن طلب التوثيق",
+      "body": "تم مراجعة طلب التوثيق الخاص بك ورفضه في هذه المرحلة. يمكنك إعادة التقديم لاحقاً.",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-12T19:21:46.136Z"
+    },
+    {
+      "id": 1781291926808,
+      "title": "تم قبول طلبك ✅",
+      "body": "مرحباً! تم قبول طلب انضمامك كتاجر في منصة LiraPro.",
+      "type": "success",
+      "icon": "admin",
+      "sender": "فريق LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-12T19:18:46.808Z"
+    },
+    {
+      "id": 1781288572597,
+      "title": "تم حذف حسابك",
+      "body": "تم حذف حساب يوسف نهائياً من المنصة.",
+      "type": "warning",
+      "icon": "admin",
+      "sender": "LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "4b40dab5-379e-4c62-8720-77dd95798ee6",
+      "createdAt": "2026-06-12T18:22:52.597Z"
+    }
+  ],
+  "0adab61d-8fb2-4fe3-8f1e-c35875c840fe": [
+    {
+      "id": 1782075226981,
+      "title": "تم تقييد حسابك التجاري لمدة 1 يوم",
+      "body": "تم تقييد حساب محمد المحمد على منصة LiraPro مؤقتاً لمدة 1 يوماً. للاستفسار تواصل مع فريق الدعم.",
+      "type": "warning",
+      "icon": "admin",
+      "recipient": "specific",
+      "targetWalletId": "0adab61d-8fb2-4fe3-8f1e-c35875c840fe",
+      "createdAt": "2026-06-21T20:53:46.981Z"
+    }
+  ],
+  "84dc16f8-4654-439d-9807-c153983a1664": [],
+  "guest-kwsxuclq": [
+    {
+      "id": 1781385120703,
+      "title": "رد جديد من فريق الدعم",
+      "body": "مرحبا",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق دعم LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "guest-kwsxuclq",
+      "createdAt": "2026-06-13T21:12:00.703Z"
+    },
+    {
+      "id": 1781385043419,
+      "title": "رد جديد من فريق الدعم",
+      "body": "Hi",
+      "type": "info",
+      "icon": "admin",
+      "sender": "فريق دعم LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "guest-kwsxuclq",
+      "createdAt": "2026-06-13T21:10:43.419Z"
+    }
+  ],
+  "18170597-ca2c-4f03-96e4-ba6bc93aef43": [
+    {
+      "id": 1786630914059,
+      "title": "تم تفعيل حسابك التجاري ✓",
+      "body": "أهلاً! تم إعادة تفعيل حساب ليرا برو صرافة على منصة LiraPro. يمكنك الآن رفع أسعارك ومزاولة نشاطك التجاري بشكل طبيعي.",
+      "type": "success",
+      "icon": "store",
+      "recipient": "specific",
+      "targetWalletId": "18170597-ca2c-4f03-96e4-ba6bc93aef43",
+      "createdAt": "2026-08-13T14:21:54.059Z"
+    },
+    {
+      "id": 1786630597134,
+      "title": "تم إيقاف حسابك التجاري",
+      "body": "تم إيقاف حساب ليرا برو صرافة على منصة LiraPro مؤقتاً من قِبَل الإدارة. للاستفسار تواصل مع فريق الدعم.",
+      "type": "warning",
+      "icon": "store",
+      "recipient": "specific",
+      "targetWalletId": "18170597-ca2c-4f03-96e4-ba6bc93aef43",
+      "createdAt": "2026-08-13T14:16:37.134Z"
+    },
+    {
+      "id": 1786579824644,
+      "title": "مرحبا",
+      "body": "مرحبا ",
+      "type": "info",
+      "icon": "admin",
+      "sender": "LiraPro",
+      "recipient": "specific",
+      "targetWalletId": "18170597-ca2c-4f03-96e4-ba6bc93aef43",
+      "createdAt": "2026-08-13T00:10:24.644Z"
+    }
+  ]
+}
